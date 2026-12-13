@@ -18,7 +18,7 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
 
-    private static final String WEB_APP_URL = "https://script.google.com/macros/s/THAY_MA_CUA_BAN_VAO_DAY/exec";
+    private static final String WEB_APP_URL = "https://https://script.google.com/macros/s/AKfycbzHrRRwVqfmcDfBqFV4yBXC-EyLlT5topwHrtqaStKFjKb48HTI8FCFVdxl3l8iQZtS2g/exec";
 
     private WebView webView;
 
